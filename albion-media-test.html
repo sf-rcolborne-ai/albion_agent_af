@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Albion Media – Product Recommendations</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 40px;
+            background: #efeff4;
+            color: #e0e0e0;
+        }
+        h1 { color: #a78bfa; }
+        p  { color: #9ca3af; max-width: 600px; }
+    </style>
+</head>
+<body>
+    <h1>Albion Media</h1>
+    <p>Your home for premium streaming content. Ask our Product Recommendation Agent anything about shows, films, or subscription plans.</p>
+
+    <!-- Embedded Messaging – Albion Media Product Recommendations -->
+    <script type="text/javascript">
+        function initEmbeddedMessaging() {
+            try {
+                embeddedservice_bootstrap.settings.language = 'en_US';
+                embeddedservice_bootstrap.init(
+                    '00DHp00000KO7mLMAT',
+                    'Albion_Media_Product_Recommendations',
+                    'https://storm-be734dbc347305.my.site.com/AlbionMediaProductRec',
+                    {
+                        scrt2URL: 'https://storm-be734dbc347305.my.salesforce.com'
+                    }
+                );
+            } catch (err) {
+                console.error('Error loading Embedded Messaging: ', err);
+            }
+        }
+    </script>
+    <script
+        type="text/javascript"
+        src="https://storm-be734dbc347305.my.site.com/AlbionMediaProductRec/assets/js/bootstrap.min.js"
+        onload="initEmbeddedMessaging()">
+    </script>
+</body>
+</html>
+`
