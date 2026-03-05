@@ -21,28 +21,26 @@
     <p>Your home for premium streaming content. Ask our Product Recommendation Agent anything about shows, films, or subscription plans.</p>
 
     <!-- Embedded Messaging – Albion Media Product Recommendations -->
-    <script type="text/javascript">
-        function initEmbeddedMessaging() {
-            try {
-                embeddedservice_bootstrap.settings.language = 'en_US';
-                embeddedservice_bootstrap.init(
-                    '00DHp00000KO7mLMAT',
-                    'Albion_Media_Product_Recommendations',
-                    'https://storm-be734dbc347305.my.site.com/AlbionMediaProductRec',
-                    {
-                        scrt2URL: 'https://storm-be734dbc347305.my.salesforce.com'
-                    }
-                );
-            } catch (err) {
-                console.error('Error loading Embedded Messaging: ', err);
-            }
-        }
-    </script>
-    <script
-        type="text/javascript"
-        src="https://storm-be734dbc347305.my.site.com/AlbionMediaProductRec/assets/js/bootstrap.min.js"
-        onload="initEmbeddedMessaging()">
-    </script>
+   <script type='text/javascript'>
+	function initEmbeddedMessaging() {
+		try {
+			embeddedservice_bootstrap.settings.language = 'en_US'; // For example, enter 'en' or 'en-US'
+
+			embeddedservice_bootstrap.init(
+				'00DHp00000KO7mL',
+				'Albion_Media_II',
+				'https://storm-be734dbc347305.my.site.com/ESWAlbionMediaII1772699624336',
+				{
+					scrt2URL: 'https://storm-be734dbc347305.my.salesforce-scrt.com'
+				}
+			);
+		} catch (err) {
+			console.error('Error loading Embedded Messaging: ', err);
+		}
+	};
+</script>
+<script type='text/javascript' src='https://storm-be734dbc347305.my.site.com/ESWAlbionMediaII1772699624336/assets/js/bootstrap.min.js' onload='initEmbeddedMessaging()'></script>
+
 </body>
 </html>
 `
